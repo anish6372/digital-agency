@@ -1,7 +1,15 @@
 .work-page {
   .container { padding-top: 80px; padding-bottom: 80px; }
 
+  .work-group { padding-top: 40px; margin-bottom: 72px; border-top: 1px solid var(--black); }
+  .work-group:last-child { margin-bottom: 0; }
+  .work-group__head { display: flex; align-items: baseline; gap: 24px; margin-bottom: 32px; }
+  .work-group__num { font-size: 18px; color: var(--red); }
+  .work-group__title { font-size: clamp(32px, 4.5vw, 64px); font-weight: 300; letter-spacing: -0.04em; line-height: 1.1; }
+
   .work-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; @media (max-width: 1000px) { grid-template-columns: repeat(2, 1fr); } @media (max-width: 600px) { grid-template-columns: 1fr; } }
+
+  .work-grid:has(> :nth-child(4):last-child) { @media (min-width: 1001px) { grid-template-columns: repeat(2, 1fr); } }
 
   .work-card {
     cursor: pointer;
@@ -12,25 +20,26 @@
       border-radius: 16px;
       overflow: hidden;
       margin-bottom: 20px;
+      background: #000;
+      border: 1px solid #e1e4e8;
     }
 
-    &__img video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .8s cubic-bezier(.16,1,.3,1); }
-    &--reel:hover &__img video { transform: scale(1.05); }
+    &__img video, &__img img { display: block; box-sizing: border-box; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .8s cubic-bezier(.16,1,.3,1); }
+    &--reel:hover &__img video, &__img img { display: block; box-sizing: border-box; transform: scale(1.05); }
     &--reel &__img { background: #000; }
 
     &__overlay {
-      position: absolute; inset: 0;
-      display: flex; align-items: flex-end;
-      padding: 24px;
-      background: rgba(220,31,62,.9);
+      position: absolute; left: 16px; bottom: 16px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: var(--red);
       color: var(--white);
-      font-weight: 700;
+      font-size: 14px; font-weight: 700;
       opacity: 0;
       transition: opacity .35s;
     }
     &:hover &__overlay { opacity: 1; }
 
-    &__cat { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: var(--red); }
     &__title { font-size: 28px; font-weight: 700; letter-spacing: -0.03em; margin: 6px 0; }
     &__desc { font-size: 16px; line-height: 1.5; color: var(--text-gray); }
   }

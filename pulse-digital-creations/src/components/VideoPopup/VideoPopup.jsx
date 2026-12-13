@@ -27,13 +27,22 @@ export default function VideoPopup({ item, items, onClose }) {
         <button className="popup__nav popup__nav--prev" onClick={goPrev}>‹</button>
         <button className="popup__nav popup__nav--next" onClick={goNext}>›</button>
         <div className="popup__video">
-          <video
-            key={current.id}
-            src={current.videoSrc}
-            controls
-            autoPlay
-            onEnded={goNext}
-          />
+          {current.videoSrc ? (
+            <video
+              key={current.id}
+              src={current.videoSrc}
+              controls
+              autoPlay
+              onEnded={goNext}
+            />
+          ) : (
+            <img
+              key={current.id}
+              src={current.image}
+              alt={current.title}
+              style={{ background: current.bg, padding: current.pad }}
+            />
+          )}
         </div>
         <div className="popup__info">
           <span className="popup__cat">{current.category}</span>

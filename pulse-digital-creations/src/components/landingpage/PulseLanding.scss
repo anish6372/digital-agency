@@ -241,7 +241,7 @@
     z-index: 10;
     &:hover { background: var(--red-dark); }
   }
-  &__video { aspect-ratio: 16/9; max-height: 62vh; background: #000; video { width: 100%; height: 100%; object-fit: contain; } }
+  &__video { aspect-ratio: 16/9; max-height: 62vh; background: #000; video, img { display: block; box-sizing: border-box; margin: 0 auto; width: 100%; height: 100%; object-fit: contain; } }
   &__info { padding: 28px 36px 36px; }
   &__cat { font-size: 13px; font-weight: 700; letter-spacing: .1em; color: var(--red); text-transform: uppercase; }
   &__title { font-size: 32px; font-weight: 700; letter-spacing: -0.03em; margin: 8px 0; }
