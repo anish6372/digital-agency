@@ -2,6 +2,7 @@ import { useState, useRef } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { services } from '../../data/services'
+import { clients } from '../../data/clients'
 import { portfolioItems } from '../../data/portfolio'
 import VideoPopup from '../VideoPopup/VideoPopup'
 import ServiceMedia from '../ServiceMedia/ServiceMedia'
@@ -35,8 +36,6 @@ function PortfolioCard({ item, index, onClick }) {
 }
 
 const categories = ['All', ...new Set(portfolioItems.map((p) => p.category))]
-
-const marqueeItems = ['Reels Production', 'Branding', 'Motion Graphics', 'Digital Marketing', 'Product Photography', 'Web Design']
 
 export default function PulseLanding() {
   const [popup, setPopup] = useState(null)
@@ -183,14 +182,24 @@ export default function PulseLanding() {
         <button className="btn-underline" onClick={() => navigate('/work')}>See all projects</button>
       </section>
 
-      {/* MARQUEE */}
-      <section className="clients-section" aria-hidden="true">
+      {/* CLIENTS */}
+      <section className="clients-section">
+        <div className="clients-header">
+          <p className="section-label">Trusted By</p>
+          <h2 className="section-title">Our Clients</h2>
+        </div>
         <div className="clients-marquee">
           <div className="clients-track">
             {[0, 1].map((n) => (
-              <div className="clients-group" key={n}>
-                {marqueeItems.map((t) => (
-                  <div className="client-logo" key={t + n}>{t}</div>
+              <div className="clients-group" key={n} aria-hidden={n === 1}>
+                {clients.map((c) => (
+                  <div
+                    className={`client-logo ${c.pad ? 'client-logo--pad' : ''} ${c.soft ? 'client-logo--soft' : ''}`}
+                    key={c.name}
+                    style={{ background: c.bg }}
+                  >
+                    <img src={c.logo} alt={n === 0 ? c.name : ''} style={{ scale: c.zoom }} />
+                  </div>
                 ))}
               </div>
             ))}
