@@ -4,6 +4,7 @@ import { motion } from 'framer-motion'
 import { services } from '../../data/services'
 import { portfolioItems } from '../../data/portfolio'
 import VideoPopup from '../VideoPopup/VideoPopup'
+import ServiceMedia from '../ServiceMedia/ServiceMedia'
 import './PulseLanding.scss'
 import './Polish.scss'
 
@@ -111,9 +112,7 @@ export default function PulseLanding() {
                 </span>
               </button>
               <div className="service-image-float" style={{ '--rotate': i % 2 ? '5deg' : '-5deg' }}>
-                {openService === i && (
-                  <video src={portfolioItems[i % portfolioItems.length].videoSrc} autoPlay muted loop playsInline />
-                )}
+                {openService === i && <ServiceMedia media={s.media} />}
               </div>
               <div className="service-item-body">
                 <p className="service-description">{s.desc}</p>
