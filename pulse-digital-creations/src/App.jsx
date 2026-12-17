@@ -8,10 +8,17 @@ import Work from './components/Workpage/Work'
 import Contact from './components/contactpage/Contact'
 import Footer from './components/Footer/Footer'
 import WhatsAppButton from './components/WhatsAppButton/WhatsAppButton'
+import { getPageSeo } from './seo'
 
 function ScrollToTop() {
   const { pathname } = useLocation()
-  useEffect(() => { window.scrollTo(0, 0) }, [pathname])
+  useEffect(() => {
+    window.scrollTo(0, 0)
+    // Keep the tab title and description right when navigating between pages.
+    const seo = getPageSeo(pathname.replace(/\/$/, '') || '/')
+    document.title = seo.title
+    document.querySelector('meta[name="description"]')?.setAttribute('content', seo.description)
+  }, [pathname])
   return null
 }
 
