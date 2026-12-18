@@ -4,6 +4,7 @@ import Navbar from './components/Navbar/Navbar'
 import Home from './components/landingpage/PulseLanding'
 import About from './components/Aboutpage/About'
 import Services from './components/ServicePage/Service'
+import ServiceDetail from './components/ServiceDetail/ServiceDetail'
 import Work from './components/Workpage/Work'
 import Contact from './components/contactpage/Contact'
 import Footer from './components/Footer/Footer'
@@ -31,6 +32,7 @@ export default function App() {
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
         <Route path="/services" element={<Services />} />
+        <Route path="/services/:slug" element={<ServiceDetail />} />
         <Route path="/work" element={<Work />} />
         <Route path="/contact" element={<Contact />} />
       </Routes>

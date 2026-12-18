@@ -1,4 +1,4 @@
-import { useNavigate } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import { services } from '../../data/services'
 import './Service.scss'
 
@@ -23,8 +23,9 @@ export default function Services() {
           <div key={s.title} className="srv-row">
             <span className="srv-row__num">{String(i + 1).padStart(2, '0')}</span>
             <div className="srv-row__main">
-              <h3 className="srv-row__title">{s.title}</h3>
+              <h3 className="srv-row__title"><Link to={`/services/${s.slug}`}>{s.title}</Link></h3>
               <p className="srv-row__desc">{s.desc}</p>
+              <Link className="srv-row__more" to={`/services/${s.slug}`}>Learn more →</Link>
             </div>
             <ul className="srv-row__tags">
               {s.items.map((it) => <li key={it}>{it}</li>)}
