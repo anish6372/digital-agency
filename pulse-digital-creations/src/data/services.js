@@ -38,7 +38,7 @@ export const services = [
     desc: 'Your brand is more than a logo — it\'s a feeling. We build complete brand identities that resonate with your audience and stand the test of time.',
     items: ['Logo creation', 'Brand identity', 'Color & typography systems', 'Brand guidelines'],
     media: [
-      { type: 'image', src: '/services/logo-dantastra.webp', alt: 'Dantastra logo' },
+      { type: 'image', src: '/services/logo-house-of-impressions.webp', alt: 'House of Impressions logo', bg: '#1a1a1a' },
       { type: 'image', src: '/services/logo-rasagola-express.webp', alt: 'RasaGola Express logo', fit: 'contain', bg: '#000', pad: 20 },
       { type: 'image', src: '/services/logo-elara.webp', alt: 'Élara & Co. Interior Design Studio logo', fit: 'contain', bg: '#1f1d1a', pad: 32 },
       { type: 'image', src: '/services/logo-white-mantra.webp', alt: 'White Mantra logo', bg: '#fff' },

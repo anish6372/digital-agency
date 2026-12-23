@@ -13,7 +13,7 @@ const sections = [
   {
     title: 'Branding & Logo Design',
     items: [
-      { id: 'dantastra', title: 'Dantastra', image: S + 'logo-dantastra.webp', bg: DARK, desc: 'Logo design for a dental brand.' },
+      { id: 'hoi-logo', title: 'House of Impressions', image: S + 'logo-house-of-impressions.webp', bg: '#1a1a1a', desc: 'Wordmark for a branding and design studio.' },
       { id: 'rasagola', title: 'RasaGola Express', image: S + 'logo-rasagola-express.webp', fit: 'contain', bg: '#000', pad: '8%', desc: 'Logo design for a sweets and snacks brand.' },
       { id: 'elara', title: 'Élara & Co.', image: S + 'logo-elara.webp', fit: 'contain', bg: DARK, pad: '12%', desc: 'Logo design for an interior design studio.' },
       { id: 'white-mantra', title: 'White Mantra', image: S + 'logo-white-mantra.webp', bg: '#fff', desc: 'Logo design for a wellness destination.' },
