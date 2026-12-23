@@ -64,6 +64,7 @@ export const services = [
     media: [
       { type: 'video', src: '/services/motion-pulse.mp4', fit: 'contain', bg: '#dd491f' },
       { type: 'video', src: '/services/motion-cosmo-experience.mp4', fit: 'contain', bg: '#ebebeb' },
+      { type: 'video', src: '/services/motion-rasagola-express.mp4', fit: 'contain', bg: '#000' },
       { type: 'video', src: '/services/ad-chai-theatre.mp4', fit: 'contain', bg: '#6b101c' },
     ],
   },

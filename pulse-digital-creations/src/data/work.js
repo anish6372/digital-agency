@@ -25,6 +25,7 @@ const sections = [
       { id: 'motion-pulse', title: 'Pulse Digital Creations', videoSrc: S + 'motion-pulse.mp4', poster: 11, fit: 'contain', bg: '#dd491f', desc: 'Animated logo reveal for our own brand.' },
       { id: 'motion-cosmo', title: 'The Cosmo Experience', videoSrc: S + 'motion-cosmo-experience.mp4', fit: 'contain', bg: '#ebebeb', desc: 'Logo animation for an at-home luxury beauty brand.' },
       { id: 'motion-chai', title: 'Chai Theatre: Navratri', videoSrc: S + 'ad-chai-theatre.mp4', poster: 4, fit: 'contain', bg: '#6b101c', desc: 'Animated festive menu reel.' },
+      { id: 'motion-rasagola', title: 'RasaGola Express: Navratri', videoSrc: S + 'motion-rasagola-express.mp4', fit: 'contain', bg: '#000', desc: 'Animated festive reel for a sweets and snacks brand.' },
     ],
   },
   {
