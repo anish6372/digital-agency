@@ -27,9 +27,11 @@ export default function ServiceDetail() {
             {service.items.map((it) => <li key={it}>{it}</li>)}
           </ul>
         </div>
-        <div className="service-detail__media">
-          <ServiceMedia media={service.media} />
-        </div>
+        {service.media.length > 0 && (
+          <div className="service-detail__media">
+            <ServiceMedia media={service.media} />
+          </div>
+        )}
       </section>
 
       <section className="service-detail__process">

@@ -9,10 +9,12 @@ export default function ServiceMedia({ media }) {
   const single = media.length === 1
 
   useEffect(() => {
-    if (single || item.type !== 'image') return
+    if (!item || single || item.type !== 'image') return
     const t = setTimeout(() => setIndex((i) => (i + 1) % media.length), IMAGE_DURATION)
     return () => clearTimeout(t)
-  }, [index, item.type, media.length, single])
+  }, [index, item, media.length, single])
+
+  if (!item) return null
 
   const style = { objectFit: item.fit || 'cover', background: item.bg, padding: item.pad }
 
