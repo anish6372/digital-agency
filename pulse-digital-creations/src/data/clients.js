@@ -6,4 +6,6 @@ export const clients = [
   { name: 'Chai Theatre', logo: '/services/logo-chai-theatre.webp', bg: '#6b101c' },
   { name: 'Élara & Co.', logo: '/services/logo-elara.webp', bg: '#1f1d1a', pad: true },
   { name: 'The Cosmo Experience', logo: '/services/logo-cosmo-experience.webp', bg: '#ebebeb' },
+  { name: 'Dr. Meghana Dental Clinic', logo: '/services/logo-dr-meghana.webp', bg: '#fff', pad: true },
+  { name: 'AKR Luxury Homes', logo: '/services/logo-akr.webp', bg: '#fff', pad: true },
 ]
