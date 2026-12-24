@@ -168,7 +168,9 @@ export const services = [
     ],
     desc: 'Start conversations that matter. End-to-end podcast production, from concept and recording to editing and social clips.',
     items: ['Video podcasts', 'Audio editing', 'Episode clips for social', 'Publishing & distribution'],
-    media: [],
+    media: [
+      { type: 'image', src: '/services/podcast-dr-meghana.webp', alt: 'Dr. Meghana video podcast episode', fit: 'contain', bg: '#000' },
+    ],
   },
   {
     icon: '📈',
@@ -187,7 +189,9 @@ export const services = [
     ],
     desc: 'Every rupee, accountable. Data-driven ad campaigns on Meta and Google focused on leads, sales and ROI.',
     items: ['Meta & Instagram ads', 'Google & YouTube ads', 'Lead generation', 'Conversion tracking & reports'],
-    media: [],
+    media: [
+      { type: 'image', src: '/services/performance-google-ads.webp', alt: 'Google Ads campaign results: 94 clicks, 42 conversions', fit: 'contain', bg: '#fff' },
+    ],
   },
   {
     icon: '🤝',
@@ -206,7 +210,9 @@ export const services = [
     ],
     desc: 'Borrow trust, build reach. We match your brand with the right creators and manage campaigns end to end.',
     items: ['Creator sourcing', 'Campaign management', 'UGC content', 'Performance tracking'],
-    media: [],
+    media: [
+      { type: 'image', src: '/services/influencer-vikir.webp', alt: 'vikir.in Instagram reel with 1M views', fit: 'contain', bg: '#fff' },
+    ],
   },
   {
     icon: '🎥',
